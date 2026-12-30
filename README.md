@@ -12,14 +12,18 @@
 
 ## 实机截图
 
-| 抵达鼠西洲 | 主城 · 调查据点 |
+| 游戏主菜单 | 抵达鼠西洲 |
 | :---: | :---: |
-| [![老鼠勇士站在停泊的木船与沙滩之间的栈桥上](./docs/screenshots/harbor.png)](./docs/screenshots/harbor.png) | [![勇士在主城与调查据点的接待员交谈](./docs/screenshots/outpost.png)](./docs/screenshots/outpost.png) |
+| [![海滩背景的《老鼠王国》主菜单，显示新游戏和读档选项](./docs/screenshots/main-menu.png)](./docs/screenshots/main-menu.png) | [![老鼠勇士站在停泊的木船与沙滩之间的栈桥上](./docs/screenshots/harbor.png)](./docs/screenshots/harbor.png) |
 
-| 普通战斗 · 投掷叉子 | Boss 战 · 四叶酸蚀涡轮 |
+| 主城 · 调查据点 | 普通战斗 · 投掷叉子 |
 | :---: | :---: |
-| [![勇士向围上来的美食怪物投掷叉子](./docs/screenshots/combat.png)](./docs/screenshots/combat.png) | [![勇士在四叶酸蚀涡轮和地上的酸液之间躲避怪物](./docs/screenshots/citrus-turbine.png)](./docs/screenshots/citrus-turbine.png) |
+| [![勇士在主城与调查据点的接待员交谈](./docs/screenshots/outpost.png)](./docs/screenshots/outpost.png) | [![勇士向围上来的美食怪物投掷叉子](./docs/screenshots/combat.png)](./docs/screenshots/combat.png) |
 
-| Boss 战 · 试作型葡挞歼灭者 α | Boss 战 · 利维坦 |
+| Boss 战 · 四叶酸蚀涡轮 | Boss 战 · 试作型葡挞歼灭者 α |
 | :---: | :---: |
-| [![试作型葡挞歼灭者 α 向勇士发射紫色弹幕](./docs/screenshots/egg-tart.png)](./docs/screenshots/egg-tart.png) | [![勇士在怪群中躲避利维坦的旋风](./docs/screenshots/leviathan.png)](./docs/screenshots/leviathan.png) |
+| [![勇士在四叶酸蚀涡轮和地上的酸液之间躲避怪物](./docs/screenshots/citrus-turbine.png)](./docs/screenshots/citrus-turbine.png) | [![试作型葡挞歼灭者 α 向勇士发射紫色弹幕](./docs/screenshots/egg-tart.png)](./docs/screenshots/egg-tart.png) |
+
+| Boss 战 · 利维坦 | 最终决战 · 鼠博士 |
+| :---: | :---: |
+| [![勇士在怪群中躲避利维坦的旋风](./docs/screenshots/leviathan.png)](./docs/screenshots/leviathan.png) | [![勇士在实验室中躲避鼠博士的交叉弹幕](./docs/screenshots/dr-mouse.png)](./docs/screenshots/dr-mouse.png) |
